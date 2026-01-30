@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.center {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+button {
+  padding: 8px 16px;
+  cursor: pointer;
+}
+.pwa-banner {
+  background-color: #317efb;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
